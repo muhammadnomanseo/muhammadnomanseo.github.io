@@ -3,20 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Noman — SEO Expert in Karachi | Technical SEO &amp; GEO</title>
+
+  <title>SEO Expert in Karachi | Muhammad Noman — Technical SEO &amp; GEO</title>
   <meta name="description" content="Muhammad Noman is an SEO expert in Karachi specializing in Technical SEO, Google Search Console audits, WordPress &amp; Shopify migrations, 301 redirects, and GEO/AEO." />
-  <meta name="author" content="Muhammad Noman" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://muhammadnomanseo.github.io/" />
 
   <link rel="icon" type="image/png" href="favicon.png?v=1" />
   <link rel="apple-touch-icon" href="favicon.png?v=1" />
 
-  <meta property="og:title" content="Muhammad Noman — SEO Expert in Karachi" />
-  <meta property="og:description" content="Technical SEO, GSC performance recovery, migrations, 301 redirects, and AI search optimization in Karachi." />
+  <meta name="google-site-verification" content="S5uuqnx0PmjjYqOFCGQVwRHseZMh3MWRMn259GxhN2c" />
+
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://muhammadnomanseo.github.io/" />
+  <meta property="og:title" content="SEO Expert in Karachi | Muhammad Noman" />
+  <meta property="og:description" content="Technical SEO, GSC audits, 301 redirects, local SEO, and AI search optimization in Karachi." />
+  <meta property="og:site_name" content="Muhammad Noman SEO" />
   <meta property="og:image" content="https://muhammadnomanseo.github.io/profile.jpeg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SEO Expert in Karachi | Muhammad Noman" />
+  <meta name="twitter:description" content="Technical SEO, GSC audits, 301 redirects, local SEO, and AI search optimization in Karachi." />
+  <meta name="twitter:image" content="https://muhammadnomanseo.github.io/profile.jpeg" />
 
   <script type="application/ld+json">
   {
@@ -26,10 +34,9 @@
         "@type": "Person",
         "@id": "https://muhammadnomanseo.github.io/#person",
         "name": "Muhammad Noman",
-        "jobTitle": "SEO Expert & Technical SEO Specialist",
         "url": "https://muhammadnomanseo.github.io/",
         "email": "mailto:Muhammadnoman0218790@gmail.com",
-        "image": "https://muhammadnomanseo.github.io/profile.jpeg",
+        "jobTitle": "SEO Expert & Technical SEO Specialist",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Karachi",
@@ -52,376 +59,519 @@
         "areaServed": {
           "@type": "City",
           "name": "Karachi"
-        },
-        "serviceType": [
-          "Technical SEO",
-          "Google Search Console Audits",
-          "WordPress & Shopify Migrations",
-          "301 Redirect Mapping",
-          "GEO / AEO Optimization"
-        ]
+        }
       }
     ]
   }
   </script>
 
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
   <style>
     :root {
-      --bg: #070d17;
-      --surface: #0e1726;
-      --surface-2: #132033;
-      --text: #eef4fb;
-      --muted: #9fb0c6;
-      --accent: #38bdf8;
-      --accent-2: #22d3ee;
-      --border: rgba(148, 163, 184, 0.16);
-      --radius: 16px;
-      --max: 1040px;
+      --bg-dark: #0a0f1c;
+      --bg-card: #111827;
+      --bg-card-hover: #1a2332;
+      --accent: #f59e0b;
+      --accent-light: #fbbf24;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --gradient: linear-gradient(135deg, #f59e0b, #d97706);
+      --border-color: rgba(245, 158, 11, 0.2);
+      --transition-smooth: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
     html { scroll-behavior: smooth; }
-    body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: radial-gradient(circle at top right, rgba(34, 211, 238, 0.12), transparent 45%), var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+    body { background-color: var(--bg-dark); color: var(--text-main); line-height: 1.7; overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; transition: var(--transition-smooth); }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to { opacity: 1; transform: translateY(0); }
     }
+    .animate { animation: fadeUp 0.8s ease forwards; }
 
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(var(--max), 92vw); margin: 0 auto; }
-
-    header {
-      position: sticky;
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 5%;
+      background: rgba(10, 15, 28, 0.86);
+      backdrop-filter: blur(14px);
+      position: fixed;
+      width: 100%;
       top: 0;
-      z-index: 20;
-      backdrop-filter: blur(12px);
-      background: rgba(7, 13, 23, 0.82);
-      border-bottom: 1px solid var(--border);
+      z-index: 1000;
+      border-bottom: 1px solid var(--border-color);
     }
-    .nav {
+    .logo { font-size: 1.45rem; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 10px; }
+    .logo img { width: 28px; height: 28px; border-radius: 7px; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 28px; font-weight: 600; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .btn-hire {
+      background: var(--gradient);
+      color: #000;
+      padding: 11px 24px;
+      border-radius: 50px;
+      font-weight: 800;
+      box-shadow: 0 0 20px rgba(245, 158, 11, 0.25);
+    }
+    .btn-hire:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(245, 158, 11, 0.45); }
+
+    .hero {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 0;
-      gap: 16px;
+      padding: 165px 5% 90px;
+      min-height: 86vh;
+      gap: 48px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
-    .brand img { width: 28px; height: 28px; border-radius: 7px; }
-    .nav-links { display: flex; gap: 20px; font-size: 0.94rem; color: var(--muted); }
-    .nav-links a:hover { color: var(--text); }
+    .hero-text { max-width: 650px; }
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+      background: rgba(245, 158, 11, 0.07);
+    }
+    .hero-text h1 { font-size: clamp(2.3rem, 4.8vw, 3.7rem); font-weight: 800; line-height: 1.1; margin-bottom: 22px; }
+    .hero-text h1 span { color: var(--accent); }
+    .hero-text p { font-size: 1.12rem; color: var(--text-muted); margin-bottom: 32px; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
 
-    .btn {
+    .btn-primary {
+      background: var(--gradient);
+      color: #000;
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 1.02rem;
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      border: 1px solid var(--border);
-      cursor: pointer;
-      transition: 0.2s ease;
-      background: transparent;
-      color: var(--text);
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #04101c;
+      gap: 10px;
       border: none;
+      cursor: pointer;
     }
-    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(245, 158, 11, 0.45); }
 
-    .hero {
-      padding: 64px 0 44px;
-      display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 32px;
+    .btn-secondary {
+      background: transparent;
+      color: #fff;
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 1.02rem;
+      border: 1px solid rgba(255,255,255,0.22);
+      display: inline-flex;
       align-items: center;
+      gap: 8px;
+      cursor: pointer;
     }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.82rem;
-      color: var(--accent-2);
-      background: rgba(34, 211, 238, 0.1);
-      border: 1px solid rgba(34, 211, 238, 0.28);
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-    h1 {
-      font-size: clamp(2rem, 4.3vw, 3.2rem);
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      margin-bottom: 14px;
-    }
-    .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 24px; max-width: 60ch; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
 
-    .profile-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      text-align: center;
-    }
-    .profile-card img {
-      width: 112px;
-      height: 112px;
-      border-radius: 50%;
+    .hero-image { position: relative; display: flex; justify-content: center; align-items: center; }
+    .hero-image img {
+      width: min(390px, 88vw);
+      aspect-ratio: 4 / 5;
       object-fit: cover;
-      border: 2px solid var(--accent);
-      margin-bottom: 12px;
+      object-position: top;
+      border-radius: 20px;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      box-shadow: 0 0 50px rgba(245, 158, 11, 0.16);
+      z-index: 2;
     }
-    .meta { color: var(--muted); font-size: 0.9rem; }
+    .glow-bg { position: absolute; width: 290px; height: 290px; background: var(--accent); filter: blur(120px); opacity: 0.22; z-index: 1; }
 
-    section { padding: 48px 0; }
-    h2 { font-size: 1.55rem; margin-bottom: 8px; }
-    .section-sub { color: var(--muted); margin-bottom: 24px; }
-
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .card h3 { font-size: 1.1rem; margin-bottom: 8px; }
-    .card p { color: var(--muted); font-size: 0.95rem; }
-    .tag {
-      display: inline-block;
-      margin-top: 12px;
-      font-size: 0.8rem;
-      color: var(--accent);
-      background: var(--surface-2);
-      padding: 4px 10px;
-      border-radius: 8px;
-    }
-
-    .steps { counter-reset: step; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-    .step {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-    }
-    .step::before {
-      counter-increment: step;
-      content: "0" counter(step);
-      display: block;
-      font-weight: 700;
-      color: var(--accent-2);
-      margin-bottom: 8px;
-    }
-
-    .cta-box {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(14, 23, 38, 0.95));
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: var(--radius);
-      padding: 32px;
+    .stats {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
+      padding: 40px 5%;
+      text-align: center;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+    .stat-item h3 { font-size: 2.5rem; color: var(--accent); font-weight: 800; }
+    .stat-item p { color: var(--text-muted); font-weight: 600; }
+
+    .sec-title { text-align: center; font-size: clamp(2rem, 3.6vw, 2.7rem); font-weight: 800; margin-bottom: 12px; }
+    .sec-title span { color: var(--accent); }
+    .sec-subtitle { text-align: center; color: var(--text-muted); margin-bottom: 52px; max-width: 700px; margin-inline: auto; }
+
+    .expertise { padding: 95px 5%; background: var(--bg-dark); }
+    .expertise-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 26px; max-width: 1180px; margin: 0 auto; }
+
+    .ful-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 22px;
+      padding: 34px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      transition: var(--transition-smooth);
+    }
+    .ful-card:hover { border-color: var(--accent); background: var(--bg-card-hover); transform: translateY(-6px); }
+    .ful-tag { display: inline-block; border: 1px solid rgba(245, 158, 11, 0.45); color: var(--accent); padding: 4px 12px; border-radius: 50px; font-size: 0.74rem; font-weight: 700; margin-bottom: 14px; text-transform: uppercase; }
+    .ful-content h3 { font-size: 1.5rem; color: #fff; margin-bottom: 8px; font-weight: 800; }
+    .ful-content p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 18px; }
+    .ful-tags-bottom { display: flex; gap: 8px; flex-wrap: wrap; }
+    .ful-tags-bottom span { background: rgba(255,255,255,0.05); color: var(--text-muted); padding: 5px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 600; }
+
+    .ful-visual {
+      width: 96px;
+      height: 96px;
+      flex-shrink: 0;
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .ful-visual i { font-size: 2.3rem; color: var(--accent); }
+    .mini-badge { position: absolute; top: -10px; right: -10px; background: var(--gradient); color: #000; padding: 3px 9px; border-radius: 50px; font-size: 0.7rem; font-weight: 800; }
+
+    .white-label-section { padding: 95px 5%; background: #0d1424; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+    .wl-hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 50px; align-items: center; max-width: 1180px; margin: 0 auto 80px; }
+    .wl-hero-text h2 { font-size: clamp(2.1rem, 4vw, 3.2rem); font-weight: 800; line-height: 1.12; margin-bottom: 18px; }
+    .wl-hero-text h2 span { color: var(--accent); }
+    .wl-hero-text p { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 24px; }
+    .wl-pills { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
+    .wl-pills span { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); padding: 6px 14px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 7px; }
+    .wl-pills i { color: var(--accent); }
+
+    .wl-visual-box { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 20px; padding: 44px; text-align: center; }
+    .circle-stat { width: 164px; height: 164px; border-radius: 50%; border: 9px solid var(--accent); display: flex; align-items: center; justify-content: center; margin: 0 auto 22px; font-size: 2.3rem; font-weight: 800; color: #fff; }
+
+    .how-partner { max-width: 1120px; margin: 0 auto 80px; }
+    .hp-title { font-size: 2.1rem; font-weight: 800; margin-bottom: 40px; }
+    .hp-title span { color: var(--accent); }
+    .hp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+    .small-circle { width: 102px; height: 102px; border-radius: 50%; border: 5px solid var(--accent); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 1.45rem; font-weight: 800; color: #fff; }
+
+    .steps-section { max-width: 1120px; margin: 0 auto; }
+    .timeline-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+    .step-item { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 20px; }
+    .step-num { color: var(--accent); font-weight: 800; font-size: 0.9rem; margin-bottom: 8px; }
+    .step-item h4 { color: #fff; margin-bottom: 6px; }
+    .step-item p { color: var(--text-muted); font-size: 0.88rem; }
+
+    .experience { padding: 95px 5%; background: var(--bg-dark); }
+    .exp-container { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+    .exp-box { background: var(--bg-card); border-left: 4px solid var(--accent); border-radius: 12px; padding: 30px; }
+    .exp-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; }
+    .exp-header h3 { color: #fff; font-size: 1.35rem; font-weight: 800; }
+    .exp-header h4 { color: var(--accent); font-weight: 600; }
+    .exp-date { background: rgba(245, 158, 11, 0.12); color: var(--accent); padding: 5px 14px; border-radius: 50px; font-size: 0.88rem; font-weight: 700; }
+    .exp-box p { color: var(--text-muted); }
+
+    .contact-section { padding: 0 5% 95px; }
+    .contact-card {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 22px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
       align-items: start;
     }
-
     .brief-form { display: grid; gap: 12px; }
     .brief-form input,
     .brief-form textarea {
       width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.94rem;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: var(--bg-dark);
+      color: var(--text-main);
+      font-size: 0.95rem;
     }
-    .brief-form input:focus,
-    .brief-form textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-    }
-    .status-note {
-      font-size: 0.88rem;
-      color: var(--accent-2);
-      min-height: 1.2em;
-    }
+    .status-msg { color: var(--accent-light); font-size: 0.9rem; min-height: 1.3em; }
 
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 26px 0;
-      color: var(--muted);
-      font-size: 0.9rem;
-      text-align: center;
-    }
+    .hamburger { display: none; font-size: 1.7rem; color: #fff; background: none; border: none; cursor: pointer; }
 
-    @media (max-width: 860px) {
-      .hero, .grid-3, .grid-2, .steps, .cta-box { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+    footer { background: #050810; padding: 56px 5% 24px; border-top: 1px solid var(--border-color); }
+    .footer-bottom { text-align: center; color: var(--text-muted); font-size: 0.92rem; }
+
+    @media (max-width: 960px) {
+      .hero { flex-direction: column-reverse; text-align: center; padding-top: 135px; }
+      .hero-btns { justify-content: center; }
+      .stats, .expertise-grid, .wl-hero, .hp-grid, .timeline-steps, .contact-card { grid-template-columns: 1fr; }
+      .hamburger { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(10, 15, 28, 0.98);
+        flex-direction: column;
+        padding: 24px 0;
+        gap: 16px;
+        text-align: center;
+        border-bottom: 1px solid var(--border-color);
+      }
+      .nav-links.active { display: flex; }
+      .btn-hire { display: none; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#">
-        <img src="favicon.png?v=1" alt="MN logo" />
-        <span>Muhammad Noman</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#proof">Proof</a>
-        <a href="#process">Process</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="btn btn-primary" href="#contact">Book SEO Audit</a>
+
+  <nav>
+    <a class="logo" href="#top">
+      <img src="favicon.png?v=1" alt="MN logo" />
+      <span>SEO by Noman</span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#top">Home</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#white-label">White Label</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
     </div>
-  </header>
 
-  <main>
-    <section class="container hero">
-      <div>
-        <span class="eyebrow">Karachi, Pakistan • Technical SEO &amp; GEO/AEO</span>
-        <h1>SEO Expert in Karachi for Search Rankings &amp; Migrations</h1>
-        <p class="lead">
-          I help businesses turn Google Search Console impressions into qualified organic traffic through clean technical architecture, safe 301 redirect migrations, indexation fixes, and AI search readiness.
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#contact">Request a Site Audit</a>
-          <a class="btn btn-ghost" href="#proof">See Case Breakdowns</a>
+    <a href="mailto:Muhammadnoman0218790@gmail.com?subject=SEO%20Audit%20Request" class="btn-hire">Hire Me</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text animate">
+        <div class="hero-badge">✦ SEO Expert in Karachi &amp; Technical Strategist</div>
+        <h1>Rank Higher. <br /><span>Drive Real Traffic.</span></h1>
+        <p>I am Muhammad Noman, an SEO expert in Karachi focused on technical SEO audits, Google Search Console recovery, 301 redirect migrations, and AI search (GEO/AEO) visibility.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">Get Free SEO Audit <i class="fas fa-arrow-right"></i></a>
+          <a href="#expertise" class="btn-secondary">Explore Services</a>
         </div>
       </div>
 
-      <aside class="profile-card">
+      <div class="hero-image animate">
+        <div class="glow-bg"></div>
         <img src="profile.jpeg" alt="Muhammad Noman — SEO Expert in Karachi" />
-        <h2>Muhammad Noman</h2>
-        <p class="meta">SEO Specialist • GSC, Redirects &amp; Content Systems</p>
-      </aside>
-    </section>
-
-    <section id="services" class="container">
-      <h2>Core SEO Services</h2>
-      <p class="section-sub">Structured for measurable crawl efficiency, intent alignment, and revenue pages.</p>
-      <div class="grid-3">
-        <article class="card">
-          <h3>Technical SEO &amp; GSC Audits</h3>
-          <p>Diagnose crawl traps, sitemap fetch issues, canonical conflicts, and position 8–20 opportunity pages.</p>
-          <span class="tag">Indexation &amp; CTR</span>
-        </article>
-        <article class="card">
-          <h3>Migrations &amp; 301 Redirects</h3>
-          <p>Preserve link equity during WordPress, Shopify, and <code>/blog/</code> path restructures with zero orphan chains.</p>
-          <span class="tag">Zero Traffic Loss</span>
-        </article>
-        <article class="card">
-          <h3>GEO, AEO &amp; Content Clusters</h3>
-          <p>Build entity-clear service hubs, schema markup, and answer-first guides for Google and AI citations.</p>
-          <span class="tag">Entity Authority</span>
-        </article>
       </div>
     </section>
 
-    <section id="proof" class="container">
-      <h2>Proof &amp; Workflows</h2>
-      <p class="section-sub">Practical SEO execution across e-commerce storefronts and service websites.</p>
-      <div class="grid-2">
-        <article class="card">
-          <h3>E-Commerce &amp; Auto Service SEO</h3>
-          <p>URL redirect hygiene, collection/blog internal linking, and Search Console query-to-page mapping across commercial storefronts.</p>
-          <span class="tag">Shopify &amp; Local SEO</span>
-        </article>
-        <article class="card">
-          <h3>CMS Migration &amp; Architecture</h3>
-          <p>Verified 301 redirect rules, clean XML sitemaps, and <code>robots.txt</code> alignment before and after launch.</p>
-          <span class="tag">Technical QA</span>
-        </article>
+    <section class="stats">
+      <div class="stat-item"><h3>GSC + Tech</h3><p>Audit &amp; Indexation Focus</p></div>
+      <div class="stat-item"><h3>301 Ready</h3><p>Safe CMS Migrations</p></div>
+      <div class="stat-item"><h3>Karachi</h3><p>Local &amp; Global Delivery</p></div>
+    </section>
+
+    <section class="expertise" id="expertise">
+      <h2 class="sec-title">My Core <span>SEO Expertise</span></h2>
+      <p class="sec-subtitle">Practical technical execution for indexation health, redirects, and search authority.</p>
+
+      <div class="expertise-grid">
+        <div class="ful-card">
+          <div class="ful-content">
+            <span class="ful-tag">On-Page &amp; Technical</span>
+            <h3>Website Optimization</h3>
+            <p>Technical audits, sitemap &amp; robots fixes, canonical cleanup, and Search Console query-to-page alignment.</p>
+            <div class="ful-tags-bottom">
+              <span>Technical Audits</span>
+              <span>Indexation</span>
+            </div>
+          </div>
+          <div class="ful-visual">
+            <div class="mini-badge">QA</div>
+            <i class="fas fa-code"></i>
+          </div>
+        </div>
+
+        <div class="ful-card">
+          <div class="ful-content">
+            <span class="ful-tag">Migrations</span>
+            <h3>Redirects &amp; Architecture</h3>
+            <p>Structured 301 redirect maps and URL hygiene during Shopify, WordPress, and blog path transitions.</p>
+            <div class="ful-tags-bottom">
+              <span>301 Redirects</span>
+              <span>Zero Chains</span>
+            </div>
+          </div>
+          <div class="ful-visual">
+            <div class="mini-badge">301</div>
+            <i class="fas fa-route"></i>
+          </div>
+        </div>
+
+        <div class="ful-card">
+          <div class="ful-content">
+            <span class="ful-tag">Local Visibility</span>
+            <h3>Karachi &amp; Local SEO</h3>
+            <p>Location-clear service pages, internal linking, and consistent entity signals for regional search intent.</p>
+            <div class="ful-tags-bottom">
+              <span>Local SEO</span>
+              <span>Entity Signals</span>
+            </div>
+          </div>
+          <div class="ful-visual">
+            <div class="mini-badge">KHI</div>
+            <i class="fas fa-map-location-dot"></i>
+          </div>
+        </div>
+
+        <div class="ful-card">
+          <div class="ful-content">
+            <span class="ful-tag">Future Search</span>
+            <h3>GEO &amp; Schema</h3>
+            <p>JSON-LD structured data, answer-first content clusters, and clarity for AI citations and search snippets.</p>
+            <div class="ful-tags-bottom">
+              <span>JSON-LD</span>
+              <span>GEO / AEO</span>
+            </div>
+          </div>
+          <div class="ful-visual">
+            <div class="mini-badge">GEO</div>
+            <i class="fas fa-robot"></i>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="process" class="container">
-      <h2>How I Work</h2>
-      <p class="section-sub">Four-step execution without guesswork.</p>
-      <div class="steps">
-        <div class="step">
-          <h3>Crawl &amp; Log Check</h3>
-          <p>Audit status codes, sitemaps, canonicals, and GSC query gaps.</p>
+    <section class="white-label-section" id="white-label">
+      <div class="wl-hero">
+        <div class="wl-hero-text">
+          <div class="hero-badge">✦ White Label SEO</div>
+          <h2>Your brand, <br /><span>clean delivery.</span></h2>
+          <p>Behind-the-scenes technical SEO, content briefs, and reporting workflows built to support agencies and growing storefronts.</p>
+
+          <div class="wl-pills">
+            <span><i class="fas fa-check-circle"></i> White-label ready</span>
+            <span><i class="fas fa-globe"></i> Remote &amp; Karachi</span>
+            <span><i class="fas fa-lock"></i> NDA-friendly</span>
+          </div>
+
+          <div class="hero-btns">
+            <a href="#contact" class="btn-primary">Request Audit Brief <i class="fas fa-arrow-right"></i></a>
+          </div>
         </div>
-        <div class="step">
-          <h3>Priority Fix List</h3>
-          <p>Target high-impression pages and broken redirect paths first.</p>
+
+        <div class="wl-visual-box">
+          <div class="circle-stat">100%</div>
+          <h4>Spec-Driven Execution</h4>
+          <p>Clear deliverables mapped to live crawl and GSC data.</p>
         </div>
-        <div class="step">
-          <h3>On-Page &amp; Schema</h3>
-          <p>Align titles, headings, internal links, and JSON-LD entities.</p>
+      </div>
+
+      <div class="how-partner">
+        <h3 class="hp-title">Built for <span>agencies and brands.</span></h3>
+        <div class="hp-grid">
+          <div class="hp-item"><div class="small-circle">01</div><h4>Audit First</h4></div>
+          <div class="hp-item"><div class="small-circle">02</div><h4>Priority Fixes</h4></div>
+          <div class="hp-item"><div class="small-circle">03</div><h4>Clean Deploy</h4></div>
+          <div class="hp-item"><div class="small-circle">04</div><h4>GSC Tracking</h4></div>
         </div>
-        <div class="step">
-          <h3>Track &amp; Iterate</h3>
-          <p>Monitor CTR, impressions, and rankings in weekly sprints.</p>
+      </div>
+
+      <div class="steps-section">
+        <h3 class="sec-title" style="text-align:left; margin-bottom:28px;">Five steps, <span>zero guesswork.</span></h3>
+        <div class="timeline-steps">
+          <div class="step-item"><div class="step-num">STEP 01</div><h4>Scope</h4><p>Define target keywords, URLs, and constraints.</p></div>
+          <div class="step-item"><div class="step-num">STEP 02</div><h4>Inspect</h4><p>Check indexing, sitemaps, and redirects.</p></div>
+          <div class="step-item"><div class="step-num">STEP 03</div><h4>Optimize</h4><p>Update titles, headings, links, and schema.</p></div>
+          <div class="step-item"><div class="step-num">STEP 04</div><h4>Verify</h4><p>Request re-indexing and check live status.</p></div>
+          <div class="step-item"><div class="step-num">STEP 05</div><h4>Iterate</h4><p>Refine based on impressions and CTR.</p></div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="container">
-      <div class="cta-box">
+    <section class="experience" id="journey">
+      <h2 class="sec-title">Professional <span>Journey</span></h2>
+      <div class="exp-container">
+        <div class="exp-box">
+          <div class="exp-header">
+            <div>
+              <h3>SEO Specialist &amp; Technical Optimizer</h3>
+              <h4>Commercial &amp; E-Commerce Projects</h4>
+            </div>
+            <span class="exp-date">Karachi, Pakistan</span>
+          </div>
+          <p>Managing technical SEO health, Google Search Console monitoring, redirect hygiene, and blog/content workflows across storefront and service websites.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-card">
         <div>
-          <h2>Need an SEO Specialist in Karachi?</h2>
-          <p class="section-sub">Send your site details directly via email or fill out the quick brief to open your email app pre-filled.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="mailto:Muhammadnoman0218790@gmail.com?subject=SEO%20Audit%20Request">Email for Audit</a>
-            <a class="btn btn-ghost" href="https://github.com/muhammadnomanseo" target="_blank" rel="noopener">GitHub Profile</a>
+          <h2 style="font-size:1.8rem; margin-bottom:10px;">Start an <span>SEO Audit</span></h2>
+          <p style="color:var(--text-muted); margin-bottom:18px;">Send your URL and main bottleneck directly to <strong>Muhammadnoman0218790@gmail.com</strong>.</p>
+          <div class="hero-btns">
+            <a class="btn-primary" href="mailto:Muhammadnoman0218790@gmail.com?subject=SEO%20Audit%20Request">Email Directly</a>
+            <a class="btn-secondary" href="https://github.com/muhammadnomanseo" target="_blank" rel="noopener">GitHub</a>
           </div>
-          <p class="meta" style="margin-top:12px;">Email: Muhammadnoman0218790@gmail.com</p>
         </div>
 
-        <form class="brief-form" id="auditBriefForm">
-          <input type="url" id="siteUrl" placeholder="Your website URL (e.g. https://example.com)" required />
-          <textarea id="goalText" rows="3" placeholder="Main bottleneck: indexing, 301 migration, or Karachi rankings" required></textarea>
-          <div class="cta-row">
-            <button class="btn btn-primary" type="submit">Send via Email</button>
-            <button class="btn btn-ghost" type="button" id="copyBriefBtn">Copy Brief</button>
+        <form class="brief-form" id="briefForm">
+          <input type="url" id="urlInput" placeholder="Website URL (e.g. https://example.com)" required />
+          <textarea id="goalInput" rows="3" placeholder="Goal: indexing, 301 redirects, or Karachi rankings" required></textarea>
+          <div class="hero-btns">
+            <button type="submit" class="btn-primary">Open Email Draft</button>
+            <button type="button" class="btn-secondary" id="copyBtn">Copy Brief</button>
           </div>
-          <p class="status-note" id="briefStatus" role="status"></p>
+          <p class="status-msg" id="statusMsg" role="status"></p>
         </form>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">
-      © 2027 Muhammad Noman — SEO Expert in Karachi.
+    <div class="footer-bottom">
+      © 2027 Muhammad Noman — SEO Expert in Karachi · Muhammadnoman0218790@gmail.com
     </div>
   </footer>
 
   <script>
-    const form = document.getElementById('auditBriefForm');
-    const copyBtn = document.getElementById('copyBriefBtn');
-    const statusEl = document.getElementById('briefStatus');
-    const emailAddress = 'Muhammadnoman0218790@gmail.com';
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
 
-    function getBriefText() {
-      const site = document.getElementById('siteUrl').value.trim();
-      const goal = document.getElementById('goalText').value.trim();
-      return `SEO Audit Request — Muhammad Noman (Karachi)\nSite: ${site}\nFocus: ${goal}`;
+    const form = document.getElementById('briefForm');
+    const copyBtn = document.getElementById('copyBtn');
+    const statusMsg = document.getElementById('statusMsg');
+    const email = 'Muhammadnoman0218790@gmail.com';
+
+    function buildBrief() {
+      const site = document.getElementById('urlInput').value.trim();
+      const goal = document.getElementById('goalInput').value.trim();
+      return `SEO Audit Request (Karachi)\nURL: ${site}\nFocus: ${goal}`;
     }
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const subject = encodeURIComponent('SEO Audit Request');
-      const body = encodeURIComponent(getBriefText());
-      window.location.href = `mailto:${emailAddress}?subject=${subject}&body=${body}`;
-      statusEl.textContent = 'Opening your email app with the pre-filled brief...';
+      const brief = buildBrief();
+      window.location.href = `mailto:${email}?subject=${encodeURIComponent('SEO Audit Request')}&body=${encodeURIComponent(brief)}`;
+      statusMsg.textContent = 'Opening email draft...';
     });
 
     copyBtn.addEventListener('click', async () => {
-      const brief = getBriefText();
+      const brief = buildBrief();
       try {
         await navigator.clipboard.writeText(brief);
-        statusEl.textContent = 'Brief copied to clipboard.';
+        statusMsg.textContent = 'Brief copied to clipboard.';
       } catch {
-        statusEl.textContent = brief;
+        statusMsg.textContent = brief;
       }
     });
   </script>
